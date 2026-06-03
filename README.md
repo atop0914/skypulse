@@ -86,6 +86,7 @@ npm run dev
 ```bash
 # 复制环境变量配置文件
 cp .env.example .env
+[![Go Version](https://img.shields.io/badge/Go-1.22+-00ADD8?logo=go)](https://go.dev/)
 
 # 构建并启动所有服务
 docker compose up -d --build
